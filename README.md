@@ -18,6 +18,11 @@ of game, not a game. Everything below is systems and tooling.
 ## Capability scope — three layers, built in order
 
 ### Layer 1 — 2D core (built first)
+**Capability target: the full 2D class** — the whole 2D line's capability
+set (the early tile-era entries through the handheld-era refinements and
+the modern entries alike), not any single entry's feature list. If a
+capability exists anywhere in the 2D class, Layer 1's systems account for
+it.
 Tile-based rooms and an interconnected world map; a player controller with
 run/jump/wall interaction; ability-gated progression (new verbs open new
 routes through old space); a persistent map system with per-room discovery
@@ -39,10 +44,20 @@ playfield: parallax depth, dynamic lighting, cinematic camera moves on
 rails, and cutscene hooks — without changing Layer 1's data or logic.
 
 ### Layer 3 — first-person 3D module
+**Capability target: the first-person adventure class** — the full
+first-person capability set: first-person platforming and shooting inside
+an interconnected, ability-gated world; lock-on targeting; scan-style
+information verbs (read the world to learn weaknesses, lore, and routes);
+traversal-form morphing; and the same map and progression systems as the
+2D layers, experienced from inside the world instead of beside it.
 A first-person exploration module on the same world/progression model:
 3D movement and aiming, lock-on style targeting, visor/scan-style
 information verbs, and morphing between traversal forms — all expressed
 through the same ability-gating and map systems as Layers 1–2.
+
+One engine, both modes: the 2D class and the first-person class are two
+presentations of a single world/progression model underneath, not two
+engines glued together.
 
 ## Reference set
 
