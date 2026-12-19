@@ -1,0 +1,51 @@
+# yokoi
+
+An open-source exploration-platformer engine — a metroidvania engine in the
+genre Gunpei Yokoi helped create, named in his honour. **yokoi is an
+independent homage. It is not affiliated with, endorsed by, or connected to
+Nintendo, and it contains no Nintendo assets, art, music, maps, characters,
+names, or branding.** All game content shipped with the engine is original
+placeholder material made for this project; the engine implements genre
+mechanics and conventions (ability-gated exploration, interconnected maps,
+sequence-aware progression) that belong to the genre, not to any one game.
+
+## Capability scope — three layers, built in order
+
+### Layer 1 — 2D core (built first)
+Tile-based rooms and an interconnected world map; a player controller with
+run/jump/wall interaction; ability-gated progression (new verbs open new
+routes through old space); a persistent map system with per-room discovery
+state; save stations / save data; enemy and boss patterns as data; a room
+editor path. This is the foundation everything else stands on, and it is
+the first build target.
+
+### Layer 2 — 2.5D presentation
+The same simulation and world model rendered with 3D geometry on a 2D
+playfield: parallax depth, dynamic lighting, cinematic camera moves on
+rails, and cutscene hooks — without changing Layer 1's data or logic.
+
+### Layer 3 — first-person 3D module
+A first-person exploration module on the same world/progression model:
+3D movement and aiming, lock-on style targeting, visor/scan-style
+information verbs, and morphing between traversal forms — all expressed
+through the same ability-gating and map systems as Layers 1–2.
+
+## Reference set
+
+Pinned git submodules of legitimately open technology only — libraries and
+open engines studied as architecture and used as dependencies. No fan
+remakes, no decompilations, no asset collections.
+
+- `refs/core/` — SDL (platform), Box2D (2D physics), Lua + sol2
+  (scripting), flecs (ECS), Dear ImGui (editor tooling)
+- `refs/2d/` — tmxlite (TMX tile maps), Godot (open engine, architecture
+  reference across all three layers)
+- `refs/25d/` — bgfx (rendering), raylib (rapid prototyping)
+- `refs/3d/` — dhewm3 (open first-person engine, architecture), Jolt
+  Physics (3D physics), cgltf (glTF models), OpenAL Soft (3D audio)
+
+## Status
+
+Staged Dec 18, 2026 under the no-build-cycles rule: this repo currently
+holds the scope, the builder prompt, and the pinned reference set. No
+build has been run. Build order when work starts: Layer 1 first.
