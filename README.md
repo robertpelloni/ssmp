@@ -1,10 +1,10 @@
-# yokoi
+# SSMP (Side-Scrolling Maze Puzzle)
 
-An open-source exploration-platformer engine — a metroidvania engine in the
-genre Gunpei Yokoi helped create, named in his honour. **yokoi is an
-independent homage. It is not affiliated with, endorsed by, or connected to
-Nintendo, and it contains no Nintendo assets, art, music, maps, characters,
-names, or branding.** All game content shipped with the engine is original
+An open-source exploration-platformer engine — a metroidvania engine of
+gameplay mechanics, map-editor features, and functionality. **SSMP is an
+independent project. It is not affiliated with, endorsed by, or connected
+to Nintendo, and it contains no Nintendo assets, art, music, maps,
+characters, names, or branding.** All game content shipped with the engine is original
 placeholder material made for this project; the engine implements genre
 mechanics and conventions (ability-gated exploration, interconnected maps,
 sequence-aware progression) that belong to the genre, not to any one game.
@@ -12,7 +12,7 @@ sequence-aware progression) that belong to the genre, not to any one game.
 ## Scope — confirmed by Robert, Dec 18, 2026
 
 **Gameplay mechanics, map-editor features, and functionality only.** No
-game content, no assets, no IP — yokoi is the machine that makes this kind
+game content, no assets, no IP — SSMP is the machine that makes this kind
 of game, not a game. Everything below is systems and tooling.
 
 ## Capability scope — three layers, built in order
@@ -63,3 +63,6 @@ remakes, no decompilations, no asset collections.
 Staged Dec 18, 2026 under the no-build-cycles rule: this repo currently
 holds the scope, the builder prompt, and the pinned reference set. No
 build has been run. Build order when work starts: Layer 1 first.
+
+*Naming history: first staged as "yokoi" in homage to Gunpei Yokoi,
+renamed SSMP on Robert's word, Dec 18, 2026.*
