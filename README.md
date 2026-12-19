@@ -9,6 +9,12 @@ placeholder material made for this project; the engine implements genre
 mechanics and conventions (ability-gated exploration, interconnected maps,
 sequence-aware progression) that belong to the genre, not to any one game.
 
+## Scope — confirmed by Robert, Dec 18, 2026
+
+**Gameplay mechanics, map-editor features, and functionality only.** No
+game content, no assets, no IP — yokoi is the machine that makes this kind
+of game, not a game. Everything below is systems and tooling.
+
 ## Capability scope — three layers, built in order
 
 ### Layer 1 — 2D core (built first)
@@ -18,6 +24,14 @@ routes through old space); a persistent map system with per-room discovery
 state; save stations / save data; enemy and boss patterns as data; a room
 editor path. This is the foundation everything else stands on, and it is
 the first build target.
+
+**The map editor is a first-class component of Layer 1**, not an
+afterthought: room and tile editing; ability-gate wiring (place a gate,
+declare which ability opens it, see the world's reachability change);
+interconnected-map layout (rooms, connections, and the world graph as one
+editable view); enemy and item placement as data; and an in-editor
+playtest loop (jump from editing a room to playing it and back without a
+restart).
 
 ### Layer 2 — 2.5D presentation
 The same simulation and world model rendered with 3D geometry on a 2D
