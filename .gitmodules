@@ -1,0 +1,42 @@
+[submodule "refs/core/sdl"]
+	path = refs/core/sdl
+	url = https://github.com/libsdl-org/SDL.git
+[submodule "refs/core/box2d"]
+	path = refs/core/box2d
+	url = https://github.com/erincatto/box2d.git
+[submodule "refs/core/lua"]
+	path = refs/core/lua
+	url = https://github.com/lua/lua.git
+[submodule "refs/core/sol2"]
+	path = refs/core/sol2
+	url = https://github.com/ThePhD/sol2.git
+[submodule "refs/core/flecs"]
+	path = refs/core/flecs
+	url = https://github.com/SanderMertens/flecs.git
+[submodule "refs/core/imgui"]
+	path = refs/core/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "refs/2d/tmxlite"]
+	path = refs/2d/tmxlite
+	url = https://github.com/fallahn/tmxlite.git
+[submodule "refs/2d/godot"]
+	path = refs/2d/godot
+	url = https://github.com/godotengine/godot.git
+[submodule "refs/25d/bgfx"]
+	path = refs/25d/bgfx
+	url = https://github.com/bkaradzic/bgfx.git
+[submodule "refs/25d/raylib"]
+	path = refs/25d/raylib
+	url = https://github.com/raysan5/raylib.git
+[submodule "refs/3d/dhewm3"]
+	path = refs/3d/dhewm3
+	url = https://github.com/dhewm/dhewm3.git
+[submodule "refs/3d/joltphysics"]
+	path = refs/3d/joltphysics
+	url = https://github.com/jrouwe/JoltPhysics.git
+[submodule "refs/3d/cgltf"]
+	path = refs/3d/cgltf
+	url = https://github.com/jkuhlmann/cgltf.git
+[submodule "refs/3d/openal-soft"]
+	path = refs/3d/openal-soft
+	url = https://github.com/kcat/openal-soft.git
