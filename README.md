@@ -9,7 +9,7 @@ placeholder material made for this project; the engine implements genre
 mechanics and conventions (ability-gated exploration, interconnected maps,
 sequence-aware progression) that belong to the genre, not to any one game.
 
-## Scope — confirmed by Robert, Dec 18, 2026
+## Scope — confirmed by Robert, Dec 19, 2026
 
 **Gameplay mechanics, map-editor features, and functionality only.** No
 game content, no assets, no IP — SSMP is the machine that makes this kind
@@ -72,6 +72,27 @@ remakes, no decompilations, no asset collections.
 - `refs/25d/` — bgfx (rendering), raylib (rapid prototyping)
 - `refs/3d/` — dhewm3 (open first-person engine, architecture), Jolt
   Physics (3D physics), cgltf (glTF models), OpenAL Soft (3D audio)
+
+### Full census — all included works (Dec 19, 2026 convention; pins read back live Dec 29, 2026)
+
+| Path | Source | Pin |
+|---|---|---|
+| refs/25d/bgfx | https://github.com/bkaradzic/bgfx.git | 480b30456b652d39d5bff0e2cdba07755f3bb910 |
+| refs/25d/raylib | https://github.com/raysan5/raylib.git | 1b66cd131a7893607bda76bda3aa4c805d14abcc |
+| refs/2d/godot | https://github.com/godotengine/godot.git | 1c20993ef3873430525f437aba20de7a7996c312 |
+| refs/2d/tmxlite | https://github.com/fallahn/tmxlite.git | f3264906264bb4795c548e1ae2bcc614bb2a3b86 |
+| refs/3d/cgltf | https://github.com/jkuhlmann/cgltf.git | 85cd62382dfea638278962690cf515023f33ed00 |
+| refs/3d/dhewm3 | https://github.com/dhewm/dhewm3.git | 505c5c85303b5db3e4a6290550c7dc239c169b6c |
+| refs/3d/joltphysics | https://github.com/jrouwe/JoltPhysics.git | e1e237ba59550369145b8f05b0e81a909d8d9e2c |
+| refs/3d/openal-soft | https://github.com/kcat/openal-soft.git | e2223265aa984332d2a6f7df288fdfc4072f1e9c |
+| refs/core/box2d | https://github.com/erincatto/box2d.git | 1b7aa84014e40caeb90cd80523d08f1473a2ebbc |
+| refs/core/flecs | https://github.com/SanderMertens/flecs.git | 3f1850fc6fa8e1b94bb79d5822c7307a1f83704e |
+| refs/core/imgui | https://github.com/ocornut/imgui.git | 4ae4a14e113feba6235430a2399253a18da67a60 |
+| refs/core/lua | https://github.com/lua/lua.git | febad3d2559631411aaa9916597617ed5a76a185 |
+| refs/core/sdl | https://github.com/libsdl-org/SDL.git | de097642587163923b8b1b382543c8550005ff32 |
+| refs/core/sol2 | https://github.com/ThePhD/sol2.git | c1f95a773c6f8f4fde8ca3efe872e7286afe4444 |
+
+**Not yet staged:** the engine's own code (Layers 1–3) — no in-house code exists yet; staging held references only, per the no-build-cycles rule. **Platform components:** none — SSMP targets the platforms its `platform` provider (SDL) covers; no platform-specific component is staged.
 
 ## Status
 
